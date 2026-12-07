@@ -3,21 +3,20 @@
 <head>
 <meta charset="utf-8">
 <title>Abdelrahman Ayman — Back-End Developer</title>
-<meta name="claude:search" content="Personal portfolio website of Abdelrahman Ayman Mohamed, a computer science student and aspiring back-end developer in Cairo. Shows skills in C++, C#, Java, Python and SQL, featured projects, competitive programming stats and education. Dark developer-style single page.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <style>
-:root{--bg:#f6f7fb;--card:#fff;--text:#14182b;--muted:#5b6280;--accent:#4f46e5;--accent2:#06b6d4;--line:#e3e6f2;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b0e1a;--card:#141830;--text:#eef0ff;--muted:#9aa2c7;--accent:#818cf8;--accent2:#22d3ee;--line:#252a4a;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#0b0e1a;--card:#141830;--text:#eef0ff;--muted:#9aa2c7;--accent:#818cf8;--accent2:#22d3ee;--line:#252a4a;color-scheme:dark}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+:root{--bg:#f6f7fb;--card:#fff;--text:#14182b;--muted:#5b6280;--accent:#4f46e5;--accent2:#06b6d4;--line:#e3e6f2}
+@media (prefers-color-scheme:dark){:root{--bg:#0b0e1a;--card:#141830;--text:#eef0ff;--muted:#9aa2c7;--accent:#818cf8;--accent2:#22d3ee;--line:#252a4a;color-scheme:dark}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6}
 .wrap{max-width:960px;margin:0 auto;padding:0 20px}
-nav{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+nav{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
 nav .wrap{display:flex;justify-content:space-between;align-items:center;height:56px}
 nav b{font-family:ui-monospace,Menlo,Consolas,monospace;color:var(--accent)}
 nav a{color:var(--muted);text-decoration:none;margin-left:18px;font-size:14px}nav a:hover{color:var(--accent)}
 @media(max-width:560px){nav a:nth-child(n+3){display:none}}
-.hero{padding:80px 0 60px}
+.hero{padding:70px 0 60px}
+.photo{width:150px;height:150px;border-radius:50%;object-fit:cover;border:3px solid var(--accent);margin-bottom:18px;display:block}
 .tag{font-family:ui-monospace,Menlo,Consolas,monospace;color:var(--accent2);font-size:14px}
 h1{font-size:clamp(34px,7vw,58px);line-height:1.1;margin:10px 0 14px}
 h1 span{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
@@ -49,6 +48,7 @@ footer{border-top:1px solid var(--line);padding:40px 0;text-align:center;color:v
 <nav><div class="wrap"><b>&lt;aboda/&gt;</b><div><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#journey">Journey</a><a href="#contact">Contact</a></div></div></nav>
 
 <header class="hero"><div class="wrap">
+<img class="photo" src="Me.jpg" alt="Abdelrahman Ayman">
 <div class="tag">Hello, I’m</div>
 <h1>Abdelrahman <span>Ayman</span></h1>
 <p class="lead" id="about">Aspiring back-end developer and 3rd-year Computer &amp; Information Sciences student at Ain Shams University. I build clean, well-structured software with a strong foundation in OOP, data structures and problem solving.</p>
@@ -89,7 +89,7 @@ footer{border-top:1px solid var(--line);padding:40px 0;text-align:center;color:v
 <h2>Featured Projects</h2><p>Hands-on work applying core engineering principles.</p>
 <div class="grid">
 <div class="card"><h3>Bank Management System</h3><p>Banking app managing clients, transactions and a currency exchange engine, with a multi-attempt login and a granular permissions matrix.</p><div class="chips"><span class="chip">C++</span><span class="chip">OOP</span><span class="chip">Security</span></div><a class="code" href="https://github.com/abodda/Bank_OOP" target="_blank" rel="noopener">View code on GitHub &rarr;</a></div>
-<div class="card"><h3>X-O Windows Forms App</h3><p>Responsive desktop Tic-Tac-Toe with two-player support and real-time win/draw detection.</p><div class="chips"><span class="chip">C#</span><span class="chip">WinForms</span><span class="chip">Event-driven</span></div><a class="code" href="https://github.com/abodda" target="_blank" rel="noopener">View code on GitHub &rarr;</a></div>
+<div class="card"><h3>X-O Windows Forms App</h3><p>Responsive desktop Tic-Tac-Toe with two-player support and real-time win/draw detection.</p><div class="chips"><span class="chip">C#</span><span class="chip">WinForms</span><span class="chip">Event-driven</span></div><a class="code" href="https://github.com/abodda/X-O_Windows-Forms" target="_blank" rel="noopener">View code on GitHub &rarr;</a></div>
 <div class="card"><h3>Stone-Paper-Scissor</h3><p>Command-line game with a randomized computer opponent, custom rounds and live statistics.</p><div class="chips"><span class="chip">C++</span><span class="chip">Game loop</span><span class="chip">Validation</span></div><a class="code" href="https://github.com/abodda/stone-paper-scissor" target="_blank" rel="noopener">View code on GitHub &rarr;</a></div>
 </div>
 </div></section>
@@ -109,7 +109,6 @@ footer{border-top:1px solid var(--line);padding:40px 0;text-align:center;color:v
 <p>Open to internships and back-end opportunities.</p>
 <div class="btns" style="justify-content:center">
 <a class="btn p" href="https://www.linkedin.com/in/abodaayman/" target="_blank" rel="noopener">Message me on LinkedIn</a>
-<a class="btn" href="https://codeforces.com/profile/Aboda_2024" target="_blank" rel="noopener">Codeforces</a>
 <a class="btn" href="https://github.com/abodda" target="_blank" rel="noopener">GitHub</a>
 <a class="btn" href="https://wa.me/201127397296" target="_blank" rel="noopener">WhatsApp</a>
 <a class="btn" href="tel:+201127397296">📞 01127397296</a>
